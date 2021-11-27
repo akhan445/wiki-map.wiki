@@ -1,9 +1,3 @@
-# Wiki-Map
-
-## Description
-
-A web app that allows users to collaboratively create maps which list multiple "points". For example: "Best Places to Eat Around Town" or "Locations of Movie Scenes".
-
 Requirements:
 - users can see a list of the available maps
 - users can view a map

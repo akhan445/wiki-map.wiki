@@ -1,4 +1,4 @@
-Requirements:
+App Requirements:
 - users can see a list of the available maps
 - users can view a map
 - a map can contain many points
